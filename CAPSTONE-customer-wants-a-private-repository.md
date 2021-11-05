@@ -1,0 +1,1 @@
+The reason CAPSTONE customer prefers private repository so that the information and the code is not leaked and misused further. The best practice is to use a Private repository to be safe from the threats.
